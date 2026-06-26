@@ -104,7 +104,7 @@ project/
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/anmolydv156/EE200_Sonic_signatures
 ```
 
 Move into the project directory
@@ -193,11 +193,7 @@ To improve reliability, the application rejects weak matches using minimum vote 
 
 **GitHub Repository**
 
-https://github.com/YOUR_USERNAME/YOUR_REPOSITORY
-
-**Live Streamlit App**
-
-https://YOUR_STREAMLIT_APP.streamlit.app
+https://github.com/anmolydv156/EE200_Sonic_signatures
 
 ---
 
